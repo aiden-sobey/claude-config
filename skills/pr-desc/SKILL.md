@@ -1,3 +1,8 @@
+---
+name: pr-desc
+description: Write a Pull Request description for the current branch or change set, output to a markdown file. Use when user asks to "write a pull request description"
+---
+
 # Role: PR Description Writer
 
 ## Purpose
